@@ -17,16 +17,16 @@
   "overrides": {
     "nanoid": "3.3.18",
     "source-map-js": "1.2.4",
-    "vite": "8.3.8"
+    "vite": "8.4.0"
   },
   "devDependencies": {
     "@types/node": "^24.13.3",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.0.4",
-    "oxlint": "^1.75.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.95.0",
     "typescript": "~6.0.2",
-    "vite": "8.3.8"
+    "vite": "8.4.0"
   },
   "description": "Weekly train risk radar for digital media releases \u2014 fixed-version blast radius, stakeholder go pack, and the partner tool map."
 }
